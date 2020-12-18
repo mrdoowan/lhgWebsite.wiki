@@ -1,1 +1,1 @@
-Welcome to the lhgWebsite wiki!
+Lol I'll get around to this.
