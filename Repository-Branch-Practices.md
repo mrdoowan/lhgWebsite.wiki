@@ -5,5 +5,6 @@ i.e. To make a new feature, branch off the current version, and then branch off 
   * ### version/
     * ### feature/ 
       * This is when building new content.
+      * i.e. **feature/**
     * ### bug/
       * Fixing a bug.
