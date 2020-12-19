@@ -9,4 +9,4 @@ i.e. To make a new feature, branch off the current version, and then branch off 
       * T## is based on task number (dependent on whatever software tracking method we use)
     * ### bug/
       * Fixing a bug.
-      * i.e. **bug/**
+      * i.e. **bug/**[Description]
