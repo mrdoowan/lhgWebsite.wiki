@@ -5,6 +5,8 @@ i.e. To make a new feature, branch off the current version, and then branch off 
   * ### version/
     * ### feature/ 
       * This is when building new content.
-      * i.e. **feature/**
+      * i.e. **feature/**T##_[Description]
+      * T## is based on task number (dependent on whatever software tracking method we use)
     * ### bug/
       * Fixing a bug.
+      * i.e. **bug/**
