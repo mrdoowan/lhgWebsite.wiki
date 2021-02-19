@@ -1,10 +1,11 @@
 # Overall
-* vB.6 - Client 0.1.5, Server 0.1.5
-* vB.5 - Client 0.1.4, Server 0.1.4
-* vB.4 - Client 0.1.3, Server 0.1.3
-* vB.3 - Client 0.1.2, Server 0.1.3
-* vB.2 - Client 0.1.1, Server 0.1.2
-* vB.1 - Client 0.1.0, Server 0.1.1
+* vB.5.1 - Client 0.1.5, Server 0.1.6
+* vB.5 - Client 0.1.5, Server 0.1.5
+* vB.4 - Client 0.1.4, Server 0.1.4
+* vB.3 - Client 0.1.3, Server 0.1.3
+* vB.2 - Client 0.1.2, Server 0.1.3
+* vB.1 - Client 0.1.1, Server 0.1.2
+* vB.0.1 - Client 0.1.0, Server 0.1.1
 * vB.0 - Client 0.1.0, Server 0.1.0
 * vA.7.1 - Client 0.0.10, Server 0.0.8
 * vA.7 - Client 0.0.9, Server 0.0.7
@@ -61,8 +62,10 @@
     + First Github commit for collaboration purposes.
 
 # Server
++ 0.1.6
+    + Deployment now under Babel for ES6 javascript
 + 0.1.5
-    + Established test endpoints
+    + Established test endpoints for MySQL and DynamoDb
     + MatchSetup Save/Submit PUT API requests
     + Complete refactor into Javascript ES6 + Babel
 + 0.1.4
