@@ -1,4 +1,5 @@
 # Overall
+* vB.5.2 - Client 0.1.5, Server 0.1.6
 * vB.5.1 - Client 0.1.5, Server 0.1.6
 * vB.5 - Client 0.1.5, Server 0.1.5
 * vB.4 - Client 0.1.4, Server 0.1.4
