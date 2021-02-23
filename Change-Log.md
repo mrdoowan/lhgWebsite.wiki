@@ -1,8 +1,8 @@
 # Overall
 * vB.5.3 - Client 0.1.5, Server 0.1.6
-* vB.5.2 - Client 0.1.5, Server 0.1.6
-* vB.5.1 - Client 0.1.5, Server 0.1.6
-* vB.5 - Client 0.1.5, Server 0.1.5
+* vB.5.2 - Client 0.1.5, Server 0.1.6 (https://github.com/mrdoowan/lhgWebsite/pull/41)
+* vB.5.1 - Client 0.1.5, Server 0.1.6 (https://github.com/mrdoowan/lhgWebsite/pull/38)
+* vB.5 - Client 0.1.5, Server 0.1.5 (https://github.com/mrdoowan/lhgWebsite/pull/35)
 * vB.4 - Client 0.1.4, Server 0.1.4
 * vB.3 - Client 0.1.3, Server 0.1.3
 * vB.2 - Client 0.1.2, Server 0.1.3
