@@ -7,6 +7,7 @@ i.e. To make a new feature, branch off the current version, and then branch off 
       * This is when building new content.
       * i.e. **feature/**T##_[Description]
       * T## is based on task number (keeping track manually through Trello lol)
-    * ### bug/
-      * Fixing a bug.
-      * i.e. **bug/**[Description]
+  * ### bug/
+    * Will always branch from main.
+    * Fixing a bug that needs to be fixed immediately.
+    * i.e. **bug/**[Description]
