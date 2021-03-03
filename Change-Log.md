@@ -1,4 +1,5 @@
 # Overall
+* vB.6 - Client 0.1.6, Server 0.1.7 (https://github.com/mrdoowan/lhgWebsite/pull/61)
 * vB.5.7 - Client 0.1.5, Server 0.1.6 (https://github.com/mrdoowan/lhgWebsite/pull/55)
 * vB.5.6 - Client 0.1.5, Server 0.1.6 (https://github.com/mrdoowan/lhgWebsite/pull/53)
 * vB.5.5 - Client 0.1.5, Server 0.1.6 (https://github.com/mrdoowan/lhgWebsite/pull/50)
@@ -30,6 +31,8 @@
 * 1.0.0 will be the first major release
 
 # Client
++ 0.1.6
+    + Match Setup Page improvements
 + 0.1.5
     + Match Setup Page
 + 0.1.4
@@ -68,6 +71,8 @@
     + First Github commit for collaboration purposes.
 
 # Server
++ 0.1.7
+    + New/Modified API requests for Season, Profile, and Teams
 + 0.1.6
     + Deployment now under Babel for ES6 javascript
 + 0.1.5
