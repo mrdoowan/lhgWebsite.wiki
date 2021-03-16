@@ -32,6 +32,9 @@
 * 1.0.0 will be the first major release
 
 # Client
++ 0.1.6.1
+    + Red/Blue, Red/Green Palettes
+    + Leaderboard visual QoL
 + 0.1.6
     + Match Setup Page improvements
 + 0.1.5
@@ -72,6 +75,12 @@
     + First Github commit for collaboration purposes.
 
 # Server
++ 0.1.8
+    + Auth token
+    + Weekly DynamoDb backups
+    + New API Requests (Team, Season, Match, Profile)
+    + Simultaneous Promise calls for Profile/Team Datagrids
+    + Pick/Bans Datagrids now using versions
 + 0.1.7
     + New/Modified API requests for Season, Profile, and Teams
 + 0.1.6
