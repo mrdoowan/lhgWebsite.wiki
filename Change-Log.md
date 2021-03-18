@@ -32,7 +32,7 @@
 * 1.0.0 will be the first major release
 
 # Client
-+ 0.1.6.1
++ 0.1.7
     + Red/Blue, Red/Green Palettes
     + Leaderboard visual QoL
 + 0.1.6
