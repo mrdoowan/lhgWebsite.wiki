@@ -1,5 +1,5 @@
 # Overall
-# vB.8 - client 0.1.6, Server 0.1.9 ()
+* vB.8 - client 0.1.6, Server 0.1.9 ()
 * vB.7 - Client 0.1.6, Server 0.1.8 (https://github.com/mrdoowan/lhgWebsite/pull/78)
 * vB.6 - Client 0.1.6, Server 0.1.7 (https://github.com/mrdoowan/lhgWebsite/pull/61)
 * vB.5.7 - Client 0.1.5, Server 0.1.6 (https://github.com/mrdoowan/lhgWebsite/pull/55)
