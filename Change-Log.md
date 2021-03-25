@@ -35,6 +35,7 @@
 + 0.1.7
     + Red/Blue, Red/Green Palettes
     + Leaderboard visual QoL
+    + Modified ChampionSquare and added new column of stats for Team/Player Datagrids
 + 0.1.6
     + Match Setup Page improvements
 + 0.1.5
