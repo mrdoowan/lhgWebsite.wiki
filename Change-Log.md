@@ -1,4 +1,5 @@
 # Overall
+# vB.8 - client 0.1.6, Server 0.1.9 ()
 * vB.7 - Client 0.1.6, Server 0.1.8 (https://github.com/mrdoowan/lhgWebsite/pull/78)
 * vB.6 - Client 0.1.6, Server 0.1.7 (https://github.com/mrdoowan/lhgWebsite/pull/61)
 * vB.5.7 - Client 0.1.5, Server 0.1.6 (https://github.com/mrdoowan/lhgWebsite/pull/55)
@@ -76,6 +77,10 @@
     + First Github commit for collaboration purposes.
 
 # Server
++ 0.1.9
+    + Create New Match Object includes new stats: K/P%@15&25, K+A@15&25, DPMDIFF
+    + Included Position X&Y for all kills in Match
+    + New API requests to invalidate matches
 + 0.1.8
     + Auth token
     + Weekly DynamoDb backups
