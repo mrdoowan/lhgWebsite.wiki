@@ -1,5 +1,5 @@
 # Overall
-* vB.8 - client 0.1.6, Server 0.1.9 ()
+* vB.8 - client 0.1.7, Server 0.1.9 ()
 * vB.7 - Client 0.1.6, Server 0.1.8 (https://github.com/mrdoowan/lhgWebsite/pull/78)
 * vB.6 - Client 0.1.6, Server 0.1.7 (https://github.com/mrdoowan/lhgWebsite/pull/61)
 * vB.5.7 - Client 0.1.5, Server 0.1.6 (https://github.com/mrdoowan/lhgWebsite/pull/55)
@@ -37,6 +37,7 @@
     + Red/Blue, Red/Green Palettes
     + Leaderboard visual QoL
     + Modified ChampionSquare and added new column of stats for Team/Player Datagrids
+    + New ItemSquare/SpellSquare and Match Summary
 + 0.1.6
     + Match Setup Page improvements
 + 0.1.5
@@ -81,6 +82,7 @@
     + Create New Match Object includes new stats: K/P%@15&25, K+A@15&25, DPMDIFF
     + Included Position X&Y for all kills in Match
     + New API requests to invalidate matches
+    + New StatiCall API requests for DDragon data
 + 0.1.8
     + Auth token
     + Weekly DynamoDb backups
