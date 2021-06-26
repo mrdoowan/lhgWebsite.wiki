@@ -83,7 +83,7 @@
     + Create New Match Object includes new stats: K/P%@15&25, K+A@15&25, DPMDIFF
     + Included Position X&Y for all kills in Match
     + New API requests to invalidate matches
-    + New StatiCall API requests for DDragon data
+    + New Static API requests for DDragon data
 + 0.1.8
     + Auth token
     + Weekly DynamoDb backups
