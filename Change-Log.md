@@ -1,6 +1,6 @@
 # Overall
-* vB.9 - Clinet 0.1.8, Server 0.1.10 ()
-* vB.8 - Client 0.1.7, Server 0.1.9 (#100)
+* vB.9 - Client 0.1.8, Server 0.1.10 ()
+* vB.8 - Client 0.1.7, Server 0.1.9 (https://github.com/mrdoowan/lhgWebsite/pull/100)
 * vB.7 - Client 0.1.6, Server 0.1.8 (https://github.com/mrdoowan/lhgWebsite/pull/78)
 * vB.6 - Client 0.1.6, Server 0.1.7 (https://github.com/mrdoowan/lhgWebsite/pull/61)
 * vB.5.7 - Client 0.1.5, Server 0.1.6 (https://github.com/mrdoowan/lhgWebsite/pull/55)
